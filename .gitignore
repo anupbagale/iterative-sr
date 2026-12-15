@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+.venv/
+.ipynb_checkpoints/
+# datasets are downloaded by scripts/download_data.py
+data/
+# full-size benchmark outputs (regenerate with scripts/benchmark.py --save)
+results/*/images/
