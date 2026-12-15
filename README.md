@@ -4,7 +4,7 @@
 non-iterative super-resolution methods, implemented from scratch on one shared
 image-formation model and benchmarked under identical conditions.**
 
-[![tests](https://github.com/YOUR_USERNAME/iterative-sr/actions/workflows/tests.yml/badge.svg)](../../actions/workflows/tests.yml)
+[![tests](https://github.com/anupbagale/iterative-sr/actions/workflows/tests.yml/badge.svg)](../../actions/workflows/tests.yml)
 ![python](https://img.shields.io/badge/python-3.9%2B-blue)
 ![license](https://img.shields.io/badge/license-MIT-green)
 
@@ -154,7 +154,7 @@ Training curves of the deep models are in `assets/training.png` and `results/tra
 ## Quick start
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/iterative-sr.git
+git clone https://github.com/anupbagale/iterative-sr.git
 cd iterative-sr
 pip install -e .            # NumPy/OpenCV methods
 pip install torch           # deep models (CPU build is fine)
