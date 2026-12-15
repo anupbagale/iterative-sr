@@ -1,0 +1,78 @@
+{
+  "ibp": {
+    "clean": {
+      "step": 2.0,
+      "iters": 28,
+      "psnr": 25.010000141575457
+    },
+    "noisy": {
+      "step": 0.25,
+      "iters": 9,
+      "psnr": 24.463487687254435
+    }
+  },
+  "ibp_adjoint": {
+    "clean": {
+      "step": 1.9,
+      "iters": 198,
+      "psnr": 24.99970809670551
+    },
+    "noisy": {
+      "step": 1.9,
+      "iters": 2,
+      "psnr": 24.45373276946929
+    }
+  },
+  "pocs": {
+    "clean": {
+      "delta": 0.0,
+      "iters": 20,
+      "psnr": 24.99827107924756
+    },
+    "noisy": {
+      "delta": 0.0196078431372549,
+      "iters": 20,
+      "psnr": 24.46934887895965
+    }
+  },
+  "tv": {
+    "clean": {
+      "weight_scale": 0.2,
+      "lam": 0.23,
+      "iters": 24,
+      "psnr": 25.18625785236437
+    },
+    "noisy": {
+      "weight_scale": 0.4,
+      "lam": 0.1,
+      "iters": 24,
+      "psnr": 24.68706428466505
+    }
+  },
+  "pnp_nlm": {
+    "clean": {
+      "h_scale": 0.45,
+      "lam": 0.1,
+      "iters": 24,
+      "psnr": 25.25504779255545
+    },
+    "noisy": {
+      "h_scale": 0.8,
+      "lam": 0.03,
+      "iters": 24,
+      "psnr": 24.729770640779055
+    }
+  },
+  "pnp_ffdnet": {
+    "clean": {
+      "lam": 2.0,
+      "iters": 24,
+      "psnr": 25.114567643153457
+    },
+    "noisy": {
+      "lam": 0.23,
+      "iters": 24,
+      "psnr": 24.69755291459564
+    }
+  }
+}

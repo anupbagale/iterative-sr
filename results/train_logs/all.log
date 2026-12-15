@@ -1,0 +1,58 @@
+ffdnet: ffdnet {'channels': 48, 'layers': 8}  params=135,564  {'task': 'denoise', 'iters': 3000, 'batch': 16, 'patch': 64, 'lr': 0.001}
+[ffdnet] it 500/3000 loss 0.0110 val 24.34 dB  1.2 min
+[ffdnet] it 1000/3000 loss 0.0055 val 26.07 dB  2.5 min
+[ffdnet] it 1500/3000 loss 0.0033 val 26.55 dB  3.7 min
+[ffdnet] it 2000/3000 loss 0.0028 val 26.95 dB  5.0 min
+[ffdnet] it 2500/3000 loss 0.0026 val 27.06 dB  6.2 min
+[ffdnet] it 3000/3000 loss 0.0026 val 27.07 dB  7.4 min
+dbpn4: dbpn {'scale': 4, 'channels': 24, 'feat': 48, 'stages': 4}  params=780,339  {'task': 'bicubic', 'iters': 3000, 'batch': 16, 'patch': 64, 'lr': 0.0005}
+[dbpn4] it 500/3000 loss 0.0367 val 25.64 dB  4.7 min
+[dbpn4] it 1000/3000 loss 0.0346 val 25.79 dB  9.7 min
+[dbpn4] it 1500/3000 loss 0.0338 val 25.79 dB  14.8 min
+[dbpn4] it 2000/3000 loss 0.0338 val 25.90 dB  20.2 min
+[dbpn4] it 2500/3000 loss 0.0337 val 25.89 dB  25.8 min
+[dbpn4] it 3000/3000 loss 0.0338 val 25.90 dB  31.3 min
+dbpn1: dbpn {'scale': 4, 'channels': 24, 'feat': 48, 'stages': 1}  params=113,979  {'task': 'bicubic', 'iters': 3000, 'batch': 16, 'patch': 64, 'lr': 0.0005}
+[dbpn1] it 500/3000 loss 0.0378 val 25.28 dB  0.9 min
+[dbpn1] it 1000/3000 loss 0.0363 val 25.47 dB  1.8 min
+[dbpn1] it 1500/3000 loss 0.0353 val 25.54 dB  2.7 min
+[dbpn1] it 2000/3000 loss 0.0352 val 25.59 dB  3.6 min
+[dbpn1] it 2500/3000 loss 0.0351 val 25.60 dB  4.5 min
+[dbpn1] it 3000/3000 loss 0.0353 val 25.61 dB  5.4 min
+plain: plain {'scale': 4, 'channels': 48, 'blocks': 10}  params=377,379  {'task': 'bicubic', 'iters': 3000, 'batch': 16, 'patch': 64, 'lr': 0.0005}
+[plain] it 500/3000 loss 0.0386 val 24.98 dB  1.7 min
+[plain] it 1000/3000 loss 0.0375 val 25.29 dB  3.4 min
+[plain] it 1500/3000 loss 0.0353 val 25.71 dB  5.1 min
+[plain] it 2000/3000 loss 0.0345 val 25.82 dB  6.8 min
+[plain] it 2500/3000 loss 0.0343 val 25.79 dB  8.6 min
+[plain] it 3000/3000 loss 0.0343 val 25.81 dB  10.3 min
+usrnet: usrnet {'iters': 4, 'ch': (24, 48, 72), 'nb': 1}  params=240,891  {'task': 'random', 'iters': 3000, 'batch': 8, 'patch': 64, 'lr': 0.0005}
+[usrnet] it 500/3000 loss 0.0843 val 25.23 dB  7.4 min
+[usrnet] it 1000/3000 loss 0.0440 val 25.49 dB  13.3 min
+[usrnet] it 1500/3000 loss 0.0425 val 25.62 dB  19.4 min
+[usrnet] it 2000/3000 loss 0.0409 val 25.63 dB  25.7 min
+[usrnet] it 2500/3000 loss 0.0402 val 25.68 dB  32.4 min
+[usrnet] it 3000/3000 loss 0.0410 val 25.68 dB  39.1 min
+diffusion: diffusion {'scale': 4, 'ch': (24, 48, 96)}  params=622,923  {'task': 'diffusion', 'iters': 5000, 'batch': 12, 'patch': 64, 'lr': 0.0005}
+[diffusion] it 500/5000 loss 0.2516 val 22.41 dB  4.4 min
+[diffusion] it 1000/5000 loss 0.1394 val 24.40 dB  8.8 min
+[diffusion] it 1500/5000 loss 0.1277 val 23.82 dB  13.0 min
+[diffusion] it 2000/5000 loss 0.1195 val 24.41 dB  17.3 min
+[diffusion] it 2500/5000 loss 0.1185 val 23.75 dB  21.5 min
+[diffusion] it 3000/5000 loss 0.1168 val 24.21 dB  25.6 min
+resuming from iteration 3000
+diffusion: diffusion {'scale': 4, 'ch': (24, 48, 96)}  params=622,923  {'task': 'diffusion', 'iters': 5000, 'batch': 12, 'patch': 64, 'lr': 0.0005}
+[diffusion] it 3500/5000 loss 0.1130 val 24.51 dB  29.5 min
+[diffusion] it 4000/5000 loss 0.1091 val 24.45 dB  33.8 min
+[diffusion] it 4500/5000 loss 0.1109 val 24.51 dB  38.1 min
+[diffusion] it 5000/5000 loss 0.1078 val 24.45 dB  42.0 min
+ffdnet: ffdnet {'channels': 48, 'layers': 8}  params=135,564  {'task': 'denoise', 'iters': 8000, 'batch': 16, 'patch': 64, 'lr': 0.001}
+[ffdnet] it 1000/8000 loss 0.0048 val 25.96 dB  2.3 min
+[ffdnet] it 2000/8000 loss 0.0017 val 27.15 dB  4.6 min
+[ffdnet] it 3000/8000 loss 0.0013 val 27.69 dB  7.0 min
+[ffdnet] it 4000/8000 loss 0.0012 val 28.30 dB  9.4 min
+[ffdnet] it 5000/8000 loss 0.0010 val 28.51 dB  11.8 min
+[ffdnet] it 6000/8000 loss 0.0009 val 28.70 dB  14.0 min
+[ffdnet] it 7000/8000 loss 0.0009 val 28.79 dB  16.2 min
+[ffdnet] it 8000/8000 loss 0.0009 val 28.82 dB  18.4 min
+DONE2
